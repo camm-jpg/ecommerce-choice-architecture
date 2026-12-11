@@ -1,0 +1,5 @@
+segment,total_sessions,share_of_sessions_percent,avg_session_duration_minutes,avg_distinct_items_touched,conversion_rate_percent,conversion_wilson_95ci_low_percent,conversion_wilson_95ci_high_percent,non_converting_sessions_percent,converting_sessions_implied_from_rounded_rate
+casual browser,1649410,93.63,0.37,1.2,0.33,0.32,0.34,99.67,5443
+indecisive navigator,12103,0.69,30.67,7.7,9.08,8.58,9.61,90.92,1099
+other,95376,5.41,17.81,2.6,6.82,6.66,6.98,93.18,6505
+power shopper,4786,0.27,84.26,23.5,25.03,23.82,26.28,74.97,1198

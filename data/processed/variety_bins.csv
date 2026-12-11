@@ -1,0 +1,5 @@
+distinct_items_touched_bin,total_visitors,share_of_visitors_percent,visitors_with_purchase,conversion_rate_percent,conversion_wilson_95ci_low_percent,conversion_wilson_95ci_high_percent
+1-5,1380595,98.08,9166,0.66,0.65,0.68
+6-10,19199,1.36,1284,6.69,6.34,7.05
+11-20,5659,0.4,710,12.55,11.71,13.43
+21+,2127,0.15,559,26.28,24.45,28.19

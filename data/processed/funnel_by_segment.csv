@@ -1,0 +1,5 @@
+segment,total_sessions,view_events,addtocart_events,transaction_events,addtocart_events_per_100_view_events,transaction_events_per_100_addtocart_events
+casual browser,1649410,4094380,61320,12468,1.5,20.33
+indecisive navigator,12103,239970,15988,4922,6.66,30.79
+other,95376,716156,39096,16806,5.46,42.99
+power shopper,4786,278118,22260,10718,8.0,48.15
