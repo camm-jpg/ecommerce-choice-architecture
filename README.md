@@ -80,7 +80,8 @@ an intent-aware choice test, with intent measured before treatment instead of in
 - source data: [retailrocket ecommerce dataset on kaggle](https://www.kaggle.com/datasets/retailrocket/ecommerce-dataset), events table with visitorid, timestamp in milliseconds, event, and itemid.
 - sessions: a new session starts after more than 30 minutes of inactivity for the same visitor. that is 1,800,000 milliseconds.
 - distinct items touched: count of distinct itemid values in a session across all event types, preserved from the original run so the summary tables match. it is not view-only, and i label it that way on purpose.
-- tools: sql in sqlite, tableau public for the interactive dashboard.
+- tools: sql in sqlite, tableau public for the interactive dashboard, python with pandas and matplotlib for the notebook.
+- notebook: [notebooks/01_segment_analysis.ipynb](notebooks/01_segment_analysis.ipynb) redoes the segment maths from the processed tables, so anyone can check the numbers above.
 
 ## files in this repo
 
@@ -97,6 +98,8 @@ an intent-aware choice test, with intent measured before treatment instead of in
 - `docs/methods_and_limits.md` explains method choices and limits.
 - `docs/data_dictionary.md` defines every metric and field.
 - `docs/experiment_plan.md` is the test i would run next.
+- `notebooks/01_segment_analysis.ipynb` redoes the segment maths in python from the processed tables.
+- `requirements.txt` lists the python packages the notebook needs.
 - `.gitignore` keeps raw data and local files out of git.
 
 raw event data is not in this repo. download it from kaggle, load the events table into sqlite, then run the sql files in order. each sql file states its question, input, and output grain at the top.
