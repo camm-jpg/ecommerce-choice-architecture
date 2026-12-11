@@ -1,0 +1,12 @@
+# raw data stays out of git, download it from kaggle
+*.zip
+data/raw/
+events.csv
+item_properties*.csv
+category_tree.csv
+
+# local and generated files
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+*.twbx
